@@ -71,3 +71,12 @@ Local mock upstreams (HTTP on 127.0.0.1) are blocked by the SSRF guard. For loca
 
 ## Security notes
 No `.env` is included. If the original `.env.example` password was ever real, rotate it. Integration credentials are encrypted at rest and never returned by the API.
+
+## 5. Group Member
+
+| Name | Student Id |
+|---|:---:|
+| Ankur Gupta | 20252651008 |
+| Kartik Karnwal | 20252651028 |
+| Kirti Gautam | 20252651029 |
+| Pintu | 20252651038 |
